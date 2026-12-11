@@ -336,6 +336,9 @@ Run the evaluation using:
 python evaluate.py
 ```
 
+**Deployment Update:** The application currently uses Gemini 3.6 Flash for answer generation due to quota limitations encountered with Gemini 3.5 Flash-Lite. The reported evaluation metrics were obtained using the previous generation model. The embedding model, vector index, retrieval architecture, and evidence validation pipeline remain unchanged.
+
+
 ### Evaluation Results
 
 | Metric | Baseline | Optimized |
